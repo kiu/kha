@@ -50,6 +50,7 @@ CMD_IDENT_RES, CMD_UP, CMD_STATS_REQ, CMD_STATS_RES = 0xE1, 0xE2, 0xE5, 0xE6
 DEFAULT_GURU_INTERVAL_S = 11 * 60
 LOG_WINDOW_H = 24
 QUIET_S = 3  # export once the log has been quiet this long
+BUSY_S = 60  # while the log never goes quiet (a flood): commit and export at most this often
 PROBE_MIN_S = 3600  # --probe: at most one ident broadcast per hour
 
 # 15:59:33.905 KS 00 RX L10 FE1 TB7 (U) CE6 [STATS RES]    <FF000000 00000000 790000>
@@ -133,6 +134,7 @@ class Collector:
       if runtime and k in runtime:
         setattr(self, k, runtime[k])
     self.position = self.meta("position")  # {"inode", "offset"} of the log file read last
+    self.read_to = None  # position read but not committed yet
 
   def meta(self, key, value=None):
     if value is None:
@@ -360,7 +362,8 @@ def rotated(path):
 
 
 def catch_up(c, path):
-  """Read whatever is new since the stored position, across a rotation; commit. Returns True on changes."""
+  """Read whatever is new since the stored position, across a rotation. Returns True on changes; the new
+  position waits in c.read_to for the next commit."""
   if not os.path.exists(path):
     return False
   inode = os.stat(path).st_ino
@@ -385,8 +388,17 @@ def catch_up(c, path):
     lines, offset = read_lines(path)
     changed |= process(c, lines)
   if changed or pos is None or offset != pos["offset"] or inode != pos["inode"]:
-    c.commit({"inode": inode, "offset": offset})
+    c.read_to = {"inode": inode, "offset": offset}
+    c.position = c.read_to  # the next read starts here, committed or not
   return changed
+
+
+def commit(c):
+  """Commit what catch_up read, if anything. A crash before it loses nothing: the log is read again from the
+  last committed position."""
+  if c.read_to:
+    c.commit(c.read_to)
+    c.read_to = None
 
 
 def probe(c, target):
@@ -429,6 +441,7 @@ def main():
   t0 = time.monotonic()
   resumed = c.position is not None
   catch_up(c, args.log)
+  commit(c)
   if args.probe:
     probe(c, args.probe)
   if c.last_change:
@@ -438,15 +451,20 @@ def main():
         flush=True)
   if not args.follow:
     return
-  # export once the log has been quiet for QUIET_S: one write per burst (guru round), none while idle
-  dirty, quiet_since = False, time.monotonic()
+  # commit and export once the log has been quiet for QUIET_S: one disk write per burst (guru round), none
+  # while idle; if it never goes quiet, at most every BUSY_S
+  dirty, quiet_since, written = False, time.monotonic(), time.monotonic()
   while True:
+    now = time.monotonic()
     if catch_up(c, args.log):
-      dirty, quiet_since = True, time.monotonic()
-    elif dirty and time.monotonic() - quiet_since >= QUIET_S:
-      c.export(args.out)
-      dirty = False
-      print(f"{datetime.datetime.now():%H:%M:%S} exported (data {c.last_change[11:19]})", flush=True)
+      dirty, quiet_since = True, now
+    if c.read_to and (now - quiet_since >= QUIET_S or now - written >= BUSY_S):
+      commit(c)
+      if dirty:
+        c.export(args.out)
+        dirty = False
+        print(f"{datetime.datetime.now():%H:%M:%S} exported (data {c.last_change[11:19]})", flush=True)
+      written = now
     time.sleep(0.5)
 
 
