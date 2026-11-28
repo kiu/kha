@@ -20,9 +20,34 @@ Uses [kha-gateway-usb](../../kha-nodes/kha-gateway-usb) and [kha-gateway-usb-ser
   hex file (CRC-32 over 0x4000..0xFFFF without the final XOR, as the node computes it at every boot;
   stacks before the full-CRC change stopped at 0xFFFE). Nodes whose UP got lost are asked by ident. A
   lost bootloader UP is accepted when the app CRC changed to the new one. Exit code 1 if one fails.
+- TX ON (`FFF1`) goes out whatever happens after TX OFF (an error, Ctrl-C), so the other nodes don't stay
+  silent until their next reboot.
 - The replies come back over UDP: the bridge sends the gateway's lines to the last UDP sender for 60 s.
 - Short pauses by default (~35 s for a 16-page app). `--slow` uses the original fixed pauses; they are
   also used when no node answers the ident, because the result can't be checked then.
+
+## kha_rollout.py
+
+`kha_rollout.py [--build] [--gateways] [--only XX,YY] [--go]`: updates every node whose app differs from
+the `dist/` build in the repo. Without `--go` it only prints the plan.
+
+- Plan: ident of all nodes (the gateway behind `--remote` through `--local`), app CRC of each node against
+  the CRC of its project's hex file, and a check that no build is older than its sources or the stack.
+- Steps: a group when every node of that board type and rev in the group needs the update, else by
+  address. Gateways only with `--gateways`, last, each by address and through the other bridge: first the
+  one behind `--local` (through `--remote`), then the one behind `--remote` (through `--local`, once the
+  first answers again). Never a gateway through itself.
+- Per step: reads the registers of every node it reaches (the RAM copy, what the node runs with right now),
+  flashes with `kha_fw.py`, reads them again and writes every byte that differs back (audio mode, relay
+  states). Stops at the first failure.
+- Marks start and end on the bus with a NOP frame to EE (`EE00` + "ROLLOUT <time>" in ASCII), so both
+  gateway logs can be cut there, and writes plan, register copies and results to
+  `logs/rollout-<time>.json`.
+- `--build` runs make for the projects whose build is older than their sources (Windows: subst to a short
+  drive letter, MPLAB's make, the avr toolchain). Only those: every build embeds its build time, so a fresh
+  build always differs from what the nodes run.
+- Bridges: `--remote` (default 192.168.1.1, kha_listen) and `--local` (default 127.0.0.1,
+  `kha_serial_log.py`). Without the local bridge everything works except the gateway behind `--remote`.
 
 ## kha_backup.py
 

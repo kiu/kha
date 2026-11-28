@@ -199,68 +199,70 @@ def go():
   print("TX: F0 KHA_CMD_MANAGEMENT_TX_DISABLE")
   bus.send("FFF0")
   sleep(2)
+  try:
+    print("TX: FF KHA_CMD_MANAGEMENT_REBOOT")
+    since = time.time()
+    bus.send("{}FF{}{}".format(device_addr, board_type, board_rev))
+    if fast:
+      # every node sends a bootloader UP after the reboot, then BOOT STAY keeps it in the bootloader
+      booted = bus.wait_up(since, nodes, False, BOOT_UP_TIMEOUT, matches)
+      for i in range(0, 2):
+        print("TX: FD KHA_CMD_MANAGEMENT_BOOT_NOT_EXIT")
+        bus.send("{}FD{}{}".format(device_addr, board_type, board_rev))
+        sleep(0.3)
+    else:
+      sleep(2)
+      for i in range(0, 6):
+        # stay
+        print("TX: FD KHA_CMD_MANAGEMENT_BOOT_NOT_EXIT")
+        bus.send("{}FD{}{}".format(device_addr, board_type, board_rev))
+        sleep(1)
+      booted = {a: n for a, n in bus.messages(CMD_UP, since).items() if not n.app}
+    for a in nodes:
+      if a not in booted:
+        print("  {:02X}: no bootloader UP (lost, or didn't reboot)".format(a))
 
-  print("TX: FF KHA_CMD_MANAGEMENT_REBOOT")
-  since = time.time()
-  bus.send("{}FF{}{}".format(device_addr, board_type, board_rev))
-  if fast:
-    # every node sends a bootloader UP after the reboot, then BOOT STAY keeps it in the bootloader
-    booted = bus.wait_up(since, nodes, False, BOOT_UP_TIMEOUT, matches)
-    for i in range(0, 2):
-      print("TX: FD KHA_CMD_MANAGEMENT_BOOT_NOT_EXIT")
-      bus.send("{}FD{}{}".format(device_addr, board_type, board_rev))
-      sleep(0.3)
-  else:
+    print("TX: FC KHA_CMD_MANAGEMENT_BOOT_WIPE_FLASH")
+    bus.send("{}FC{}{}".format(device_addr, board_type, board_rev))
     sleep(2)
-    for i in range(0, 6):
-      # stay
-      print("TX: FD KHA_CMD_MANAGEMENT_BOOT_NOT_EXIT")
-      bus.send("{}FD{}{}".format(device_addr, board_type, board_rev))
-      sleep(1)
-    booted = {a: n for a, n in bus.messages(CMD_UP, since).items() if not n.app}
-  for a in nodes:
-    if a not in booted:
-      print("  {:02X}: no bootloader UP (lost, or didn't reboot)".format(a))
 
-  print("TX: FC KHA_CMD_MANAGEMENT_BOOT_WIPE_FLASH")
-  bus.send("{}FC{}{}".format(device_addr, board_type, board_rev))
-  sleep(2)
+    for page in range(PAGE_START, PAGE_END):
 
-  for page in range(PAGE_START, PAGE_END):
+      print("Page: {} / {}".format(page, PAGE_END))
+      check_all_FF = 1
+      for p in range(0, PAGE_SIZE):
+        if (ih[page * PAGE_SIZE + p] != 0xFF):
+          check_all_FF = 0
+          break;
+      if check_all_FF:
+        continue
 
-    print("Page: {} / {}".format(page, PAGE_END))
-    check_all_FF = 1
-    for p in range(0, PAGE_SIZE):
-      if (ih[page * PAGE_SIZE + p] != 0xFF):
-        check_all_FF = 0
-        break;
-    if check_all_FF:
-      continue
+      for part in range(0, (int)(PAGE_SIZE / PART_SIZE)):
+        addr = (page * PAGE_SIZE) + (part * PART_SIZE)
+        msg = "{}FA{}{}{}".format(device_addr, board_type, board_rev, "%0.2X" % part)
+        for pos in range(0, PART_SIZE):
+          msg = msg + ("%0.2X" % ih[addr + pos])
+        bus.send(msg)
+        sleep(timing["part"])
 
-    for part in range(0, (int)(PAGE_SIZE / PART_SIZE)):
-      addr = (page * PAGE_SIZE) + (part * PART_SIZE)
-      msg = "{}FA{}{}{}".format(device_addr, board_type, board_rev, "%0.2X" % part)
-      for pos in range(0, PART_SIZE):
-        msg = msg + ("%0.2X" % ih[addr + pos])
-      bus.send(msg)
-      sleep(timing["part"])
+      bus.send("{}F9{}{}{}".format(device_addr, board_type, board_rev, "%0.2X" % page))
+      sleep(timing["page"])
 
-    bus.send("{}F9{}{}{}".format(device_addr, board_type, board_rev, "%0.2X" % page))
-    sleep(timing["page"])
+    print("TX: FF KHA_CMD_MANAGEMENT_REBOOT")
+    since = time.time()
+    bus.send("{}FF{}{}".format(device_addr, board_type, board_rev))
+    if fast:
+      # bootloader UP, the bootloader times out, app UP with the CRC of the new flash content
+      up = bus.wait_up(since, nodes, True, APP_UP_TIMEOUT, matches)
+    else:
+      sleep(8)
+      up = {a: n for a, n in bus.messages(CMD_UP, since).items() if n.app}
 
-  print("TX: FF KHA_CMD_MANAGEMENT_REBOOT")
-  since = time.time()
-  bus.send("{}FF{}{}".format(device_addr, board_type, board_rev))
-  if fast:
-    # bootloader UP, the bootloader times out, app UP with the CRC of the new flash content
-    up = bus.wait_up(since, nodes, True, APP_UP_TIMEOUT, matches)
-  else:
-    sleep(8)
-    up = {a: n for a, n in bus.messages(CMD_UP, since).items() if n.app}
-
-  print("TX: F1 KHA_CMD_MANAGEMENT_TX_ENABLE")
-  bus.send("FFF1")
-  sleep(1)
+  finally:
+    # whatever happened above (error, Ctrl-C): the other nodes must not stay silent until their next reboot
+    print("TX: F1 KHA_CMD_MANAGEMENT_TX_ENABLE")
+    bus.send("FFF1")
+    sleep(1)
 
   print("--- END {} ({:.0f} s) ---\n".format(os.path.basename(fn), time.time() - started))
 
