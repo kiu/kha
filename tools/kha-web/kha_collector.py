@@ -68,6 +68,7 @@ RE_PROTO_LOG = re.compile(r"^KS ([0-9A-F]{2}) ([0-9A-F]{2}) ([0-9A-F]{2}) ([0-9A
 PROTO_DECODE_ERRORS = {  # same texts as the human format
   0x41: "RX Decode failed, un-escaped START found", 0x42: "RX Decode failed, no START found",
   0x43: "RX Decode failed, exceeding length: {1} ({2})", 0x44: "RX Decode failed, CRC expected {1} but read {2}",
+  0x47: "RX Decode failed, frame cut short after {1} of {2} bytes",
 }
 
 
