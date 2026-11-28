@@ -549,7 +549,7 @@ Address of section .text set to 0x4000
 .rela.plt
  *(.rela.plt)
 
-.text           0x0000000000004000     0x38c8
+.text           0x0000000000004000     0x3918
  *(.vectors)
  .vectors       0x0000000000004000       0x90 C:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/AVR-Dx_DFP/2.4.286/gcc/dev/avr64dd32/avrxmega2/crtavr64dd32.o
                 0x0000000000004000                __vector_default
@@ -565,229 +565,229 @@ Address of section .text set to 0x4000
  *libprintf_flt.a:*(.progmem.data)
  *libc.a:*(.progmem.data)
  *(.progmem*)
- .progmem.data.__c.5075
+ .progmem.data.__c.5077
                 0x0000000000004090       0x27 build/default/production/main.o
- .progmem.data.__c.5073
+ .progmem.data.__c.5075
                 0x00000000000040b7       0x1e build/default/production/main.o
- .progmem.data.__c.5051
+ .progmem.data.__c.5053
                 0x00000000000040d5        0x2 build/default/production/main.o
- .progmem.data.__c.5049
+ .progmem.data.__c.5051
                 0x00000000000040d7        0x9 build/default/production/main.o
- .progmem.data.__c.5047
+ .progmem.data.__c.5049
                 0x00000000000040e0        0xb build/default/production/main.o
- .progmem.data.__c.5037
+ .progmem.data.__c.5039
                 0x00000000000040eb       0x11 build/default/production/main.o
- .progmem.data.__c.5035
+ .progmem.data.__c.5037
                 0x00000000000040fc       0x33 build/default/production/main.o
- .progmem.data.__c.5027
+ .progmem.data.__c.5029
                 0x000000000000412f        0xa build/default/production/main.o
- .progmem.data.__c.5025
+ .progmem.data.__c.5027
                 0x0000000000004139       0x22 build/default/production/main.o
- .progmem.data.__c.5020
+ .progmem.data.__c.5022
                 0x000000000000415b        0xc build/default/production/main.o
- .progmem.data.__c.5018
+ .progmem.data.__c.5020
                 0x0000000000004167       0x3c build/default/production/main.o
- .progmem.data.__c.5016
+ .progmem.data.__c.5018
                 0x00000000000041a3        0xc build/default/production/main.o
- .progmem.data.__c.5014
+ .progmem.data.__c.5016
                 0x00000000000041af       0x23 build/default/production/main.o
- .progmem.data.__c.5008
+ .progmem.data.__c.5010
                 0x00000000000041d2        0x2 build/default/production/main.o
- .progmem.data.__c.5006
+ .progmem.data.__c.5008
                 0x00000000000041d4        0x9 build/default/production/main.o
- .progmem.data.__c.5004
+ .progmem.data.__c.5006
                 0x00000000000041dd        0xb build/default/production/main.o
- .progmem.data.__c.4996
+ .progmem.data.__c.4998
                 0x00000000000041e8        0x5 build/default/production/main.o
- .progmem.data.__c.4990
+ .progmem.data.__c.4992
                 0x00000000000041ed        0x2 build/default/production/main.o
- .progmem.data.__c.4988
+ .progmem.data.__c.4990
                 0x00000000000041ef        0x2 build/default/production/main.o
- .progmem.data.__c.4983
+ .progmem.data.__c.4985
                 0x00000000000041f1        0x2 build/default/production/main.o
- .progmem.data.__c.4981
+ .progmem.data.__c.4983
                 0x00000000000041f3        0x5 build/default/production/main.o
- .progmem.data.__c.4977
+ .progmem.data.__c.4979
                 0x00000000000041f8        0x3 build/default/production/main.o
- .progmem.data.__c.4975
+ .progmem.data.__c.4977
                 0x00000000000041fb        0xe build/default/production/main.o
- .progmem.data.__c.4972
+ .progmem.data.__c.4974
                 0x0000000000004209        0xe build/default/production/main.o
- .progmem.data.__c.4969
+ .progmem.data.__c.4971
                 0x0000000000004217        0xe build/default/production/main.o
- .progmem.data.__c.4966
+ .progmem.data.__c.4968
                 0x0000000000004225        0xe build/default/production/main.o
- .progmem.data.__c.4963
+ .progmem.data.__c.4965
                 0x0000000000004233        0xe build/default/production/main.o
- .progmem.data.__c.4960
+ .progmem.data.__c.4962
                 0x0000000000004241        0xe build/default/production/main.o
- .progmem.data.__c.4957
+ .progmem.data.__c.4959
                 0x000000000000424f        0xe build/default/production/main.o
- .progmem.data.__c.4954
+ .progmem.data.__c.4956
                 0x000000000000425d        0xe build/default/production/main.o
- .progmem.data.__c.4951
+ .progmem.data.__c.4953
                 0x000000000000426b        0xe build/default/production/main.o
- .progmem.data.__c.4948
+ .progmem.data.__c.4950
                 0x0000000000004279        0xe build/default/production/main.o
- .progmem.data.__c.4945
+ .progmem.data.__c.4947
                 0x0000000000004287        0xe build/default/production/main.o
- .progmem.data.__c.4942
+ .progmem.data.__c.4944
                 0x0000000000004295        0xe build/default/production/main.o
- .progmem.data.__c.4939
+ .progmem.data.__c.4941
                 0x00000000000042a3        0xe build/default/production/main.o
- .progmem.data.__c.4936
+ .progmem.data.__c.4938
                 0x00000000000042b1        0xe build/default/production/main.o
- .progmem.data.__c.4933
+ .progmem.data.__c.4935
                 0x00000000000042bf        0xe build/default/production/main.o
- .progmem.data.__c.4930
+ .progmem.data.__c.4932
                 0x00000000000042cd        0xe build/default/production/main.o
- .progmem.data.__c.4927
+ .progmem.data.__c.4929
                 0x00000000000042db        0xe build/default/production/main.o
- .progmem.data.__c.4924
+ .progmem.data.__c.4926
                 0x00000000000042e9        0xe build/default/production/main.o
- .progmem.data.__c.4921
+ .progmem.data.__c.4923
                 0x00000000000042f7        0xe build/default/production/main.o
- .progmem.data.__c.4918
+ .progmem.data.__c.4920
                 0x0000000000004305        0xe build/default/production/main.o
- .progmem.data.__c.4915
+ .progmem.data.__c.4917
                 0x0000000000004313        0xe build/default/production/main.o
- .progmem.data.__c.4912
+ .progmem.data.__c.4914
                 0x0000000000004321        0xe build/default/production/main.o
- .progmem.data.__c.4909
+ .progmem.data.__c.4911
                 0x000000000000432f        0xe build/default/production/main.o
- .progmem.data.__c.4906
+ .progmem.data.__c.4908
                 0x000000000000433d        0xe build/default/production/main.o
- .progmem.data.__c.4903
+ .progmem.data.__c.4905
                 0x000000000000434b        0xe build/default/production/main.o
- .progmem.data.__c.4900
+ .progmem.data.__c.4902
                 0x0000000000004359        0xe build/default/production/main.o
- .progmem.data.__c.4897
+ .progmem.data.__c.4899
                 0x0000000000004367        0xe build/default/production/main.o
- .progmem.data.__c.4894
+ .progmem.data.__c.4896
                 0x0000000000004375        0xe build/default/production/main.o
- .progmem.data.__c.4891
+ .progmem.data.__c.4893
                 0x0000000000004383        0xe build/default/production/main.o
- .progmem.data.__c.4888
+ .progmem.data.__c.4890
                 0x0000000000004391        0xe build/default/production/main.o
- .progmem.data.__c.4885
+ .progmem.data.__c.4887
                 0x000000000000439f        0xe build/default/production/main.o
- .progmem.data.__c.4882
+ .progmem.data.__c.4884
                 0x00000000000043ad        0xe build/default/production/main.o
- .progmem.data.__c.4879
+ .progmem.data.__c.4881
                 0x00000000000043bb        0xe build/default/production/main.o
- .progmem.data.__c.4876
+ .progmem.data.__c.4878
                 0x00000000000043c9        0xe build/default/production/main.o
- .progmem.data.__c.4873
+ .progmem.data.__c.4875
                 0x00000000000043d7        0xe build/default/production/main.o
- .progmem.data.__c.4869
+ .progmem.data.__c.4871
                 0x00000000000043e5        0xe build/default/production/main.o
- .progmem.data.__c.4866
+ .progmem.data.__c.4868
                 0x00000000000043f3        0x9 build/default/production/main.o
- .progmem.data.__c.4864
+ .progmem.data.__c.4866
                 0x00000000000043fc        0x2 build/default/production/main.o
- .progmem.data.__c.4862
+ .progmem.data.__c.4864
                 0x00000000000043fe        0x2 build/default/production/main.o
- .progmem.data.__c.4859
+ .progmem.data.__c.4861
                 0x0000000000004400        0x2 build/default/production/main.o
- .progmem.data.__c.4856
+ .progmem.data.__c.4858
                 0x0000000000004402        0x2 build/default/production/main.o
- .progmem.data.__c.4853
+ .progmem.data.__c.4855
                 0x0000000000004404        0x2 build/default/production/main.o
- .progmem.data.__c.4850
+ .progmem.data.__c.4852
                 0x0000000000004406        0x2 build/default/production/main.o
- .progmem.data.__c.4847
+ .progmem.data.__c.4849
                 0x0000000000004408        0x2 build/default/production/main.o
- .progmem.data.__c.4843
+ .progmem.data.__c.4845
                 0x000000000000440a        0x2 build/default/production/main.o
- .progmem.data.__c.4840
+ .progmem.data.__c.4842
                 0x000000000000440c       0x15 build/default/production/main.o
- .progmem.data.__c.4835
+ .progmem.data.__c.4837
                 0x0000000000004421       0x18 build/default/production/main.o
- .progmem.data.__c.4833
+ .progmem.data.__c.4835
                 0x0000000000004439        0x2 build/default/production/main.o
- .progmem.data.__c.4831
+ .progmem.data.__c.4833
                 0x000000000000443b       0x22 build/default/production/main.o
- .progmem.data.__c.4828
+ .progmem.data.__c.4830
                 0x000000000000445d       0x16 build/default/production/main.o
- .progmem.data.__c.4825
+ .progmem.data.__c.4827
                 0x0000000000004473       0x16 build/default/production/main.o
- .progmem.data.__c.4822
+ .progmem.data.__c.4824
                 0x0000000000004489       0x15 build/default/production/main.o
- .progmem.data.__c.4819
+ .progmem.data.__c.4821
                 0x000000000000449e       0x31 build/default/production/main.o
- .progmem.data.__c.4816
+ .progmem.data.__c.4818
                 0x00000000000044cf       0x32 build/default/production/main.o
- .progmem.data.__c.4813
+ .progmem.data.__c.4815
                 0x0000000000004501       0x36 build/default/production/main.o
- .progmem.data.__c.4810
+ .progmem.data.__c.4812
                 0x0000000000004537       0x40 build/default/production/main.o
- .progmem.data.__c.4807
+ .progmem.data.__c.4809
                 0x0000000000004577        0xc build/default/production/main.o
- .progmem.data.__c.4804
+ .progmem.data.__c.4806
                 0x0000000000004583        0xb build/default/production/main.o
- .progmem.data.__c.4801
+ .progmem.data.__c.4803
                 0x000000000000458e       0x2d build/default/production/main.o
- .progmem.data.__c.4798
+ .progmem.data.__c.4800
                 0x00000000000045bb       0x1a build/default/production/main.o
- .progmem.data.__c.4795
+ .progmem.data.__c.4797
                 0x00000000000045d5       0x32 build/default/production/main.o
- .progmem.data.__c.4792
+ .progmem.data.__c.4794
                 0x0000000000004607       0x30 build/default/production/main.o
- .progmem.data.__c.4789
+ .progmem.data.__c.4791
                 0x0000000000004637       0x21 build/default/production/main.o
- .progmem.data.__c.4786
+ .progmem.data.__c.4788
                 0x0000000000004658       0x29 build/default/production/main.o
- .progmem.data.__c.4783
+ .progmem.data.__c.4785
                 0x0000000000004681       0x3f build/default/production/main.o
- .progmem.data.__c.4780
+ .progmem.data.__c.4782
                 0x00000000000046c0       0x3b build/default/production/main.o
- .progmem.data.__c.4777
+ .progmem.data.__c.4779
                 0x00000000000046fb       0x2e build/default/production/main.o
- .progmem.data.__c.4774
+ .progmem.data.__c.4776
                 0x0000000000004729       0x42 build/default/production/main.o
- .progmem.data.__c.4771
+ .progmem.data.__c.4773
                 0x000000000000476b       0x2a build/default/production/main.o
- .progmem.data.__c.4768
+ .progmem.data.__c.4770
                 0x0000000000004795       0x2a build/default/production/main.o
- .progmem.data.__c.4765
+ .progmem.data.__c.4767
                 0x00000000000047bf       0x2b build/default/production/main.o
- .progmem.data.__c.4762
+ .progmem.data.__c.4764
                 0x00000000000047ea       0x2a build/default/production/main.o
- .progmem.data.__c.4759
+ .progmem.data.__c.4761
                 0x0000000000004814       0x26 build/default/production/main.o
- .progmem.data.__c.4756
+ .progmem.data.__c.4758
                 0x000000000000483a       0x25 build/default/production/main.o
- .progmem.data.__c.4753
+ .progmem.data.__c.4755
                 0x000000000000485f       0x48 build/default/production/main.o
- .progmem.data.__c.4750
+ .progmem.data.__c.4752
                 0x00000000000048a7       0x29 build/default/production/main.o
- .progmem.data.__c.4747
+ .progmem.data.__c.4749
                 0x00000000000048d0       0x30 build/default/production/main.o
- .progmem.data.__c.4744
+ .progmem.data.__c.4746
                 0x0000000000004900       0x26 build/default/production/main.o
- .progmem.data.__c.4741
+ .progmem.data.__c.4743
                 0x0000000000004926       0x37 build/default/production/main.o
- .progmem.data.__c.4738
+ .progmem.data.__c.4740
                 0x000000000000495d       0x1c build/default/production/main.o
- .progmem.data.__c.4735
+ .progmem.data.__c.4737
                 0x0000000000004979       0x1c build/default/production/main.o
- .progmem.data.__c.4732
+ .progmem.data.__c.4734
                 0x0000000000004995       0x1f build/default/production/main.o
- .progmem.data.__c.4729
+ .progmem.data.__c.4731
                 0x00000000000049b4       0x1f build/default/production/main.o
- .progmem.data.__c.4726
+ .progmem.data.__c.4728
                 0x00000000000049d3       0x21 build/default/production/main.o
- .progmem.data.__c.4723
+ .progmem.data.__c.4725
                 0x00000000000049f4       0x21 build/default/production/main.o
- .progmem.data.__c.4720
+ .progmem.data.__c.4722
                 0x0000000000004a15       0x23 build/default/production/main.o
- .progmem.data.__c.4717
+ .progmem.data.__c.4719
                 0x0000000000004a38       0x23 build/default/production/main.o
- .progmem.data.__c.4714
+ .progmem.data.__c.4716
                 0x0000000000004a5b       0x38 build/default/production/main.o
- .progmem.data.__c.4710
+ .progmem.data.__c.4712
                 0x0000000000004a93       0x3b build/default/production/main.o
- .progmem.data.__c.4707
+ .progmem.data.__c.4709
                 0x0000000000004ace        0xd build/default/production/main.o
                 0x0000000000004adc                . = ALIGN (0x2)
  *fill*         0x0000000000004adb        0x1 
@@ -1063,151 +1063,154 @@ Address of section .text set to 0x4000
  .text.kha_stack_cbr_log
                 0x0000000000006166        0xa build/default/production/_ext/1798121363/kha-stack.o
                 0x0000000000006166                kha_stack_cbr_log
+ .text.kha_stack_stats_get
+                0x0000000000006170       0x5a build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006170                kha_stack_stats_get
  .text.kha_stack_crc8
-                0x0000000000006170       0x2e build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006170                kha_stack_crc8
+                0x00000000000061ca       0x2e build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000061ca                kha_stack_crc8
  .text.kha_stack_eeprom_update
-                0x000000000000619e       0x32 build/default/production/_ext/1798121363/kha-stack.o
-                0x000000000000619e                kha_stack_eeprom_update
+                0x00000000000061f8       0x32 build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000061f8                kha_stack_eeprom_update
  .text.kha_stack_crc32
-                0x00000000000061d0       0x4c build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000061d0                kha_stack_crc32
+                0x000000000000622a       0x4c build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000622a                kha_stack_crc32
  .text.kha_stack_crc32_flash_and_store
-                0x000000000000621c       0xae build/default/production/_ext/1798121363/kha-stack.o
-                0x000000000000621c                kha_stack_crc32_flash_and_store
+                0x0000000000006276       0xae build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006276                kha_stack_crc32_flash_and_store
  .text.kha_stack_msg_match
-                0x00000000000062ca       0x24 build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000062ca                kha_stack_msg_match
+                0x0000000000006324       0x24 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006324                kha_stack_msg_match
  .text.kha_stack_msg_addr_type
-                0x00000000000062ee       0x30 build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000062ee                kha_stack_msg_addr_type
+                0x0000000000006348       0x30 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006348                kha_stack_msg_addr_type
  .text.kha_stack_register_cbr_change
-                0x000000000000631e        0xa build/default/production/_ext/1798121363/kha-stack.o
-                0x000000000000631e                kha_stack_register_cbr_change
+                0x0000000000006378        0xa build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006378                kha_stack_register_cbr_change
  .text.kha_stack_rx_cbr_msg_all
-                0x0000000000006328        0xa build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006328                kha_stack_rx_cbr_msg_all
+                0x0000000000006382        0xa build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006382                kha_stack_rx_cbr_msg_all
  .text.kha_stack_uart_read
-                0x0000000000006332       0x2c build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006332                kha_stack_uart_read
+                0x000000000000638c       0x30 build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000638c                kha_stack_uart_read
  .text.kha_stack_uart_init
-                0x000000000000635e       0x3a build/default/production/_ext/1798121363/kha-stack.o
-                0x000000000000635e                kha_stack_uart_init
+                0x00000000000063bc       0x40 build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000063bc                kha_stack_uart_init
  .text.kha_stack_tx_cbr_msg_all
-                0x0000000000006398        0xa build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006398                kha_stack_tx_cbr_msg_all
+                0x00000000000063fc        0xa build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000063fc                kha_stack_tx_cbr_msg_all
  .text.__vector_30
-                0x00000000000063a2       0x44 build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000063a2                __vector_30
+                0x0000000000006406       0x44 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006406                __vector_30
  .text.kha_stack_tx_slot_init
-                0x00000000000063e6       0x1c build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000063e6                kha_stack_tx_slot_init
+                0x000000000000644a       0x1c build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000644a                kha_stack_tx_slot_init
  .text.kha_stack_tx_create
-                0x0000000000006402       0xbc build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006402                kha_stack_tx_create
+                0x0000000000006466       0xbc build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006466                kha_stack_tx_create
  .text.kha_stack_log
-                0x00000000000064be       0x62 build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000064be                kha_stack_log
+                0x0000000000006522       0x62 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006522                kha_stack_log
  .text.kha_stack_stats_clear
-                0x0000000000006520       0x26 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006520                kha_stack_stats_clear
+                0x0000000000006584       0x26 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006584                kha_stack_stats_clear
  .text.kha_stack_register_get
-                0x0000000000006546       0x32 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006546                kha_stack_register_get
+                0x00000000000065aa       0x22 build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000065aa                kha_stack_register_get
  .text.kha_stack_register_set
-                0x0000000000006578       0x82 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006578                kha_stack_register_set
+                0x00000000000065cc       0x82 build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000065cc                kha_stack_register_set
  .text.kha_stack_register_wipe
-                0x00000000000065fa       0x2c build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000065fa                kha_stack_register_wipe
+                0x000000000000664e       0x2c build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000664e                kha_stack_register_wipe
  .text.kha_stack_register_store
-                0x0000000000006626       0x3c build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006626                kha_stack_register_store
+                0x000000000000667a       0x3c build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000667a                kha_stack_register_store
  .text.kha_stack_register_load
-                0x0000000000006662       0x5e build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006662                kha_stack_register_load
+                0x00000000000066b6       0x5e build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000066b6                kha_stack_register_load
  .text.kha_stack_tx_add
-                0x00000000000066c0       0x60 build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000066c0                kha_stack_tx_add
+                0x0000000000006714       0x60 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006714                kha_stack_tx_add
  .text.kha_stack_preset_set
-                0x0000000000006720       0x8e build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006720                kha_stack_preset_set
+                0x0000000000006774       0x8e build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006774                kha_stack_preset_set
  .text.kha_stack_send_ident_or_up
-                0x00000000000067ae       0xf2 build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000067ae                kha_stack_send_ident_or_up
+                0x0000000000006802       0xf2 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006802                kha_stack_send_ident_or_up
  .text.kha_stack_process_cmd
-                0x00000000000068a0      0x472 build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000068a0                kha_stack_process_cmd
+                0x00000000000068f4      0x438 build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000068f4                kha_stack_process_cmd
  .text.kha_process_rx
-                0x0000000000006d12       0x70 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006d12                kha_process_rx
+                0x0000000000006d2c       0x70 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006d2c                kha_process_rx
  .text.kha_stack_process_rx
-                0x0000000000006d82      0x154 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006d82                kha_stack_process_rx
+                0x0000000000006d9c      0x18a build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006d9c                kha_stack_process_rx
  .text.kha_stack_tx_slot_wait
-                0x0000000000006ed6       0x3a build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006ed6                kha_stack_tx_slot_wait
+                0x0000000000006f26       0x3a build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006f26                kha_stack_tx_slot_wait
  .text.kha_stack_tx_remove
-                0x0000000000006f10       0x3c build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006f10                kha_stack_tx_remove
+                0x0000000000006f60       0x3c build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006f60                kha_stack_tx_remove
  .text.kha_stack_process_tx
-                0x0000000000006f4c      0x104 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006f4c                kha_stack_process_tx
+                0x0000000000006f9c      0x104 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006f9c                kha_stack_process_tx
  .text.kha_stack_process_rx_tx
-                0x0000000000007050        0xe build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000007050                kha_stack_process_rx_tx
+                0x00000000000070a0        0xe build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000070a0                kha_stack_process_rx_tx
  .text.kha_stack_init_register
-                0x000000000000705e       0x5c build/default/production/_ext/1798121363/kha-stack.o
-                0x000000000000705e                kha_stack_init_register
+                0x00000000000070ae       0x5c build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000070ae                kha_stack_init_register
  .text.kha_stack_init_userrow
-                0x00000000000070ba       0xea build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000070ba                kha_stack_init_userrow
+                0x000000000000710a       0xea build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000710a                kha_stack_init_userrow
  .text.kha_stack_init_version_and_crc
-                0x00000000000071a4       0x8a build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000071a4                kha_stack_init_version_and_crc
+                0x00000000000071f4       0x8a build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000071f4                kha_stack_init_version_and_crc
  .text.kha_stack_init
-                0x000000000000722e       0x9e build/default/production/_ext/1798121363/kha-stack.o
-                0x000000000000722e                kha_stack_init
- .text.libgcc   0x00000000000072cc        0xc c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_tablejump2.o)
-                0x00000000000072cc                __tablejump2__
+                0x000000000000727e       0x9e build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000727e                kha_stack_init
+ .text.libgcc   0x000000000000731c        0xc c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_tablejump2.o)
+                0x000000000000731c                __tablejump2__
  .text.avr-libc
-                0x00000000000072d8       0x12 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memcpy.o)
-                0x00000000000072d8                memcpy
+                0x0000000000007328       0x12 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memcpy.o)
+                0x0000000000007328                memcpy
  .text.avr-libc
-                0x00000000000072ea       0x24 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memmove.o)
-                0x00000000000072ea                memmove
+                0x000000000000733a       0x24 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memmove.o)
+                0x000000000000733a                memmove
  .text.avr-libc
-                0x000000000000730e        0xe c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memset.o)
-                0x000000000000730e                memset
+                0x000000000000735e        0xe c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memset.o)
+                0x000000000000735e                memset
  .text.avr-libc
-                0x000000000000731c       0x4a c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(printf_p.o)
-                0x000000000000731c                printf_P
+                0x000000000000736c       0x4a c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(printf_p.o)
+                0x000000000000736c                printf_P
  .text.avr-libc
-                0x0000000000007366      0x3b4 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(vfprintf_std.o)
-                0x0000000000007366                vfprintf
+                0x00000000000073b6      0x3b4 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(vfprintf_std.o)
+                0x00000000000073b6                vfprintf
  .text.avr-libc
-                0x000000000000771a       0x16 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(strnlen_P.o)
-                0x000000000000771a                strnlen_P
+                0x000000000000776a       0x16 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(strnlen_P.o)
+                0x000000000000776a                strnlen_P
  .text.avr-libc
-                0x0000000000007730       0x16 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(strnlen.o)
-                0x0000000000007730                strnlen
+                0x0000000000007780       0x16 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(strnlen.o)
+                0x0000000000007780                strnlen
  .text.avr-libc
-                0x0000000000007746       0x60 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(fputc.o)
-                0x0000000000007746                fputc
+                0x0000000000007796       0x60 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(fputc.o)
+                0x0000000000007796                fputc
  .text.avr-libc
-                0x00000000000077a6       0xbc c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(ultoa_invert.o)
-                0x00000000000077a6                __ultoa_invert
+                0x00000000000077f6       0xbc c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(ultoa_invert.o)
+                0x00000000000077f6                __ultoa_invert
  .text.libgcc.prologue
-                0x0000000000007862       0x32 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_prologue.o)
-                0x0000000000007862                __prologue_saves__
+                0x00000000000078b2       0x32 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_prologue.o)
+                0x00000000000078b2                __prologue_saves__
  .text.libgcc.prologue
-                0x0000000000007894       0x30 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_epilogue.o)
-                0x0000000000007894                __epilogue_restores__
-                0x00000000000078c4                . = ALIGN (0x2)
+                0x00000000000078e4       0x30 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_epilogue.o)
+                0x00000000000078e4                __epilogue_restores__
+                0x0000000000007914                . = ALIGN (0x2)
  *(.fini9)
- .fini9         0x00000000000078c4        0x0 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_exit.o)
-                0x00000000000078c4                _exit
-                0x00000000000078c4                exit
+ .fini9         0x0000000000007914        0x0 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_exit.o)
+                0x0000000000007914                _exit
+                0x0000000000007914                exit
  *(.fini9)
  *(.fini8)
  *(.fini8)
@@ -1226,11 +1229,11 @@ Address of section .text set to 0x4000
  *(.fini1)
  *(.fini1)
  *(.fini0)
- .fini0         0x00000000000078c4        0x4 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_exit.o)
+ .fini0         0x0000000000007914        0x4 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_exit.o)
  *(.fini0)
-                0x00000000000078c8                _etext = .
+                0x0000000000007918                _etext = .
 
-.data           0x0000000000806000       0x26 load address 0x00000000000078c8
+.data           0x0000000000806000       0x26 load address 0x0000000000007918
                 0x0000000000806000                PROVIDE (__data_start, .)
  *(.data)
  *(.data*)
@@ -1398,8 +1401,8 @@ Address of section .text set to 0x4000
  COMMON         0x000000000080727e        0x6 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(iob.o)
                 0x000000000080727e                __iob
                 0x0000000000807284                PROVIDE (__bss_end, .)
-                0x00000000000078c8                __data_load_start = LOADADDR (.data)
-                0x00000000000078ee                __data_load_end = (__data_load_start + SIZEOF (.data))
+                0x0000000000007918                __data_load_start = LOADADDR (.data)
+                0x000000000000793e                __data_load_end = (__data_load_start + SIZEOF (.data))
 
 .noinit         0x0000000000807284        0x0
                 [!provide]                        PROVIDE (__noinit_start, .)

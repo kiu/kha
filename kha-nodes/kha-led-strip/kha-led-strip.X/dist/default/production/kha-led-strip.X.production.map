@@ -634,7 +634,7 @@ Address of section .text set to 0x4000
 .rela.plt
  *(.rela.plt)
 
-.text           0x0000000000004000     0x2cb6
+.text           0x0000000000004000     0x2d06
  *(.vectors)
  .vectors       0x0000000000004000       0x90 C:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/AVR-Dx_DFP/2.4.286/gcc/dev/avr64dd32/avrxmega2/crtavr64dd32.o
                 0x0000000000004000                __vector_default
@@ -943,205 +943,208 @@ Address of section .text set to 0x4000
  .text.kha_stack_uart_rx_complete
                 0x000000000000555e       0x36 build/default/production/_ext/1798121363/kha-stack.o
                 0x000000000000555e                kha_stack_uart_rx_complete
+ .text.kha_stack_stats_get
+                0x0000000000005594       0x5a build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005594                kha_stack_stats_get
  .text.kha_stack_crc8
-                0x0000000000005594       0x2e build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005594                kha_stack_crc8
+                0x00000000000055ee       0x2e build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000055ee                kha_stack_crc8
  .text.kha_stack_eeprom_update
-                0x00000000000055c2       0x32 build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000055c2                kha_stack_eeprom_update
+                0x000000000000561c       0x32 build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000561c                kha_stack_eeprom_update
  .text.kha_stack_crc32
-                0x00000000000055f4       0x4c build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000055f4                kha_stack_crc32
+                0x000000000000564e       0x4c build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000564e                kha_stack_crc32
  .text.kha_stack_crc32_flash_and_store
-                0x0000000000005640       0xae build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005640                kha_stack_crc32_flash_and_store
+                0x000000000000569a       0xae build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000569a                kha_stack_crc32_flash_and_store
  .text.kha_stack_msg_match
-                0x00000000000056ee       0x24 build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000056ee                kha_stack_msg_match
+                0x0000000000005748       0x24 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005748                kha_stack_msg_match
  .text.kha_stack_msg_addr_type
-                0x0000000000005712       0x30 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005712                kha_stack_msg_addr_type
+                0x000000000000576c       0x30 build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000576c                kha_stack_msg_addr_type
  .text.kha_stack_app_led_hsi_cbr
-                0x0000000000005742        0xa build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005742                kha_stack_app_led_hsi_cbr
+                0x000000000000579c        0xa build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000579c                kha_stack_app_led_hsi_cbr
  .text.kha_stack_app_led_animation_cbr
-                0x000000000000574c        0xa build/default/production/_ext/1798121363/kha-stack.o
-                0x000000000000574c                kha_stack_app_led_animation_cbr
+                0x00000000000057a6        0xa build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000057a6                kha_stack_app_led_animation_cbr
  .text.kha_stack_register_cbr_change
-                0x0000000000005756        0xa build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005756                kha_stack_register_cbr_change
+                0x00000000000057b0        0xa build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000057b0                kha_stack_register_cbr_change
  .text.kha_stack_uart_read
-                0x0000000000005760       0x2c build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005760                kha_stack_uart_read
+                0x00000000000057ba       0x30 build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000057ba                kha_stack_uart_read
  .text.kha_stack_uart_init
-                0x000000000000578c       0x3a build/default/production/_ext/1798121363/kha-stack.o
-                0x000000000000578c                kha_stack_uart_init
+                0x00000000000057ea       0x40 build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000057ea                kha_stack_uart_init
  .text.__vector_30
-                0x00000000000057c6       0x44 build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000057c6                __vector_30
+                0x000000000000582a       0x44 build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000582a                __vector_30
  .text.kha_stack_tx_slot_init
-                0x000000000000580a       0x1c build/default/production/_ext/1798121363/kha-stack.o
-                0x000000000000580a                kha_stack_tx_slot_init
+                0x000000000000586e       0x1c build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000586e                kha_stack_tx_slot_init
  .text.kha_stack_tx_create
-                0x0000000000005826       0xbc build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005826                kha_stack_tx_create
+                0x000000000000588a       0xbc build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000588a                kha_stack_tx_create
  .text.kha_stack_log
-                0x00000000000058e2       0x62 build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000058e2                kha_stack_log
+                0x0000000000005946       0x62 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005946                kha_stack_log
  .text.kha_stack_stats_clear
-                0x0000000000005944       0x26 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005944                kha_stack_stats_clear
+                0x00000000000059a8       0x26 build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000059a8                kha_stack_stats_clear
  .text.kha_stack_register_get
-                0x000000000000596a       0x32 build/default/production/_ext/1798121363/kha-stack.o
-                0x000000000000596a                kha_stack_register_get
+                0x00000000000059ce       0x22 build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000059ce                kha_stack_register_get
  .text.kha_stack_register_set
-                0x000000000000599c       0x82 build/default/production/_ext/1798121363/kha-stack.o
-                0x000000000000599c                kha_stack_register_set
+                0x00000000000059f0       0x82 build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000059f0                kha_stack_register_set
  .text.kha_stack_register_wipe
-                0x0000000000005a1e       0x2c build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005a1e                kha_stack_register_wipe
+                0x0000000000005a72       0x2c build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005a72                kha_stack_register_wipe
  .text.kha_stack_register_store
-                0x0000000000005a4a       0x3c build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005a4a                kha_stack_register_store
+                0x0000000000005a9e       0x3c build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005a9e                kha_stack_register_store
  .text.kha_stack_register_load
-                0x0000000000005a86       0x5e build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005a86                kha_stack_register_load
+                0x0000000000005ada       0x5e build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005ada                kha_stack_register_load
  .text.kha_stack_tx_add
-                0x0000000000005ae4       0x60 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005ae4                kha_stack_tx_add
+                0x0000000000005b38       0x60 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005b38                kha_stack_tx_add
  .text.kha_stack_preset_set
-                0x0000000000005b44       0x8e build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005b44                kha_stack_preset_set
+                0x0000000000005b98       0x8e build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005b98                kha_stack_preset_set
  .text.kha_stack_send_ident_or_up
-                0x0000000000005bd2       0xf2 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005bd2                kha_stack_send_ident_or_up
+                0x0000000000005c26       0xf2 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005c26                kha_stack_send_ident_or_up
  .text.kha_stack_process_cmd
-                0x0000000000005cc4      0x472 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005cc4                kha_stack_process_cmd
+                0x0000000000005d18      0x438 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005d18                kha_stack_process_cmd
  .text.kha_process_rx
-                0x0000000000006136       0x70 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006136                kha_process_rx
+                0x0000000000006150       0x70 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006150                kha_process_rx
  .text.kha_stack_process_rx
-                0x00000000000061a6      0x154 build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000061a6                kha_stack_process_rx
+                0x00000000000061c0      0x18a build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000061c0                kha_stack_process_rx
  .text.kha_stack_tx_slot_wait
-                0x00000000000062fa       0x3a build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000062fa                kha_stack_tx_slot_wait
+                0x000000000000634a       0x3a build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000634a                kha_stack_tx_slot_wait
  .text.kha_stack_tx_remove
-                0x0000000000006334       0x3c build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006334                kha_stack_tx_remove
+                0x0000000000006384       0x3c build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006384                kha_stack_tx_remove
  .text.kha_stack_process_tx
-                0x0000000000006370      0x104 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006370                kha_stack_process_tx
+                0x00000000000063c0      0x104 build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000063c0                kha_stack_process_tx
  .text.kha_stack_process_rx_tx
-                0x0000000000006474        0xe build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006474                kha_stack_process_rx_tx
+                0x00000000000064c4        0xe build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000064c4                kha_stack_process_rx_tx
  .text.kha_stack_init_register
-                0x0000000000006482       0x5c build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006482                kha_stack_init_register
+                0x00000000000064d2       0x5c build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000064d2                kha_stack_init_register
  .text.kha_stack_init_userrow
-                0x00000000000064de       0xea build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000064de                kha_stack_init_userrow
+                0x000000000000652e       0xea build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000652e                kha_stack_init_userrow
  .text.kha_stack_init_version_and_crc
-                0x00000000000065c8       0x8a build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000065c8                kha_stack_init_version_and_crc
+                0x0000000000006618       0x8a build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000006618                kha_stack_init_version_and_crc
  .text.kha_stack_init
-                0x0000000000006652       0x9e build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000006652                kha_stack_init
+                0x00000000000066a2       0x9e build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000066a2                kha_stack_init
  .text.avr-libc.fplib
-                0x00000000000066f0        0xe c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(addsf3.o)
-                0x00000000000066f0                __subsf3
-                0x00000000000066f2                __addsf3
+                0x0000000000006740        0xe c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(addsf3.o)
+                0x0000000000006740                __subsf3
+                0x0000000000006742                __addsf3
  .text.avr-libc.fplib
-                0x00000000000066fe       0xcc c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(addsf3x.o)
-                0x0000000000006720                __addsf3x
+                0x000000000000674e       0xcc c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(addsf3x.o)
+                0x0000000000006770                __addsf3x
  .text.avr-libc.fplib
-                0x00000000000067ca        0xa c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(cmpsf2.o)
-                0x00000000000067ca                __nesf2
-                0x00000000000067ca                __eqsf2
-                0x00000000000067ca                __cmpsf2
-                0x00000000000067ca                __ltsf2
-                0x00000000000067ca                __lesf2
+                0x000000000000681a        0xa c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(cmpsf2.o)
+                0x000000000000681a                __nesf2
+                0x000000000000681a                __eqsf2
+                0x000000000000681a                __cmpsf2
+                0x000000000000681a                __ltsf2
+                0x000000000000681a                __lesf2
  .text.avr-libc.fplib
-                0x00000000000067d4        0xa c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(cos.o)
-                0x00000000000067d4                cos
+                0x0000000000006824        0xa c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(cos.o)
+                0x0000000000006824                cos
  .text.avr-libc.fplib
-                0x00000000000067de        0x8 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(divsf3.o)
-                0x00000000000067de                __divsf3
+                0x000000000000682e        0x8 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(divsf3.o)
+                0x000000000000682e                __divsf3
  .text.avr-libc.fplib
-                0x00000000000067e6       0xdc c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(divsf3x.o)
-                0x0000000000006806                __divsf3x
-                0x000000000000680c                __divsf3_pse
+                0x0000000000006836       0xdc c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(divsf3x.o)
+                0x0000000000006856                __divsf3x
+                0x000000000000685c                __divsf3_pse
  .text.avr-libc.fplib
-                0x00000000000068c2       0x5e c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fixunssfsi.o)
-                0x00000000000068c2                __fixunssfsi
+                0x0000000000006912       0x5e c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fixunssfsi.o)
+                0x0000000000006912                __fixunssfsi
  .text.avr-libc.fplib
-                0x0000000000006920       0x7a c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(floatsisf.o)
-                0x0000000000006920                __floatunsisf
-                0x0000000000006924                __floatsisf
+                0x0000000000006970       0x7a c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(floatsisf.o)
+                0x0000000000006970                __floatunsisf
+                0x0000000000006974                __floatsisf
  .text.avr-libc.fplib
-                0x000000000000699a       0x48 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_cmp.o)
-                0x000000000000699a                __fp_cmp
+                0x00000000000069ea       0x48 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_cmp.o)
+                0x00000000000069ea                __fp_cmp
  .text.avr-libc.fplib
-                0x00000000000069e2        0xc c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_inf.o)
-                0x00000000000069e2                __fp_inf
+                0x0000000000006a32        0xc c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_inf.o)
+                0x0000000000006a32                __fp_inf
  .text.avr-libc.fplib
-                0x00000000000069ee        0x6 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_nan.o)
-                0x00000000000069ee                __fp_nan
+                0x0000000000006a3e        0x6 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_nan.o)
+                0x0000000000006a3e                __fp_nan
  .text.avr-libc.fplib
-                0x00000000000069f4        0xe c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_pscA.o)
-                0x00000000000069f4                __fp_pscA
+                0x0000000000006a44        0xe c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_pscA.o)
+                0x0000000000006a44                __fp_pscA
  .text.avr-libc.fplib
-                0x0000000000006a02        0xe c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_pscB.o)
-                0x0000000000006a02                __fp_pscB
+                0x0000000000006a52        0xe c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_pscB.o)
+                0x0000000000006a52                __fp_pscB
  .text.avr-libc.fplib
-                0x0000000000006a10       0x56 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_rempio2.o)
-                0x0000000000006a14                __fp_rempio2
+                0x0000000000006a60       0x56 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_rempio2.o)
+                0x0000000000006a64                __fp_rempio2
  .text.avr-libc.fplib
-                0x0000000000006a66       0x22 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_round.o)
-                0x0000000000006a66                __fp_round
+                0x0000000000006ab6       0x22 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_round.o)
+                0x0000000000006ab6                __fp_round
  .text.avr-libc.fplib
-                0x0000000000006a88       0x28 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_sinus.o)
-                0x0000000000006a88                __fp_sinus
+                0x0000000000006ad8       0x28 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_sinus.o)
+                0x0000000000006ad8                __fp_sinus
  .text.avr-libc.fplib
-                0x0000000000006ab0       0x44 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_split3.o)
-                0x0000000000006ab0                __fp_split3
-                0x0000000000006ac0                __fp_splitA
+                0x0000000000006b00       0x44 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_split3.o)
+                0x0000000000006b00                __fp_split3
+                0x0000000000006b10                __fp_splitA
  .text.avr-libc.fplib
-                0x0000000000006af4        0xe c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_zero.o)
-                0x0000000000006af4                __fp_zero
-                0x0000000000006af6                __fp_szero
+                0x0000000000006b44        0xe c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_zero.o)
+                0x0000000000006b44                __fp_zero
+                0x0000000000006b46                __fp_szero
  .text.avr-libc.fplib
-                0x0000000000006b02        0x8 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(mulsf3.o)
-                0x0000000000006b02                __mulsf3
+                0x0000000000006b52        0x8 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(mulsf3.o)
+                0x0000000000006b52                __mulsf3
  .text.avr-libc.fplib
-                0x0000000000006b0a       0xd2 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(mulsf3x.o)
-                0x0000000000006b28                __mulsf3x
-                0x0000000000006b2e                __mulsf3_pse
+                0x0000000000006b5a       0xd2 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(mulsf3x.o)
+                0x0000000000006b78                __mulsf3x
+                0x0000000000006b7e                __mulsf3_pse
  .text.avr-libc.fplib
-                0x0000000000006bdc       0x1c c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_mpack.o)
-                0x0000000000006bdc                __fp_mpack
-                0x0000000000006be0                __fp_mpack_finite
+                0x0000000000006c2c       0x1c c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_mpack.o)
+                0x0000000000006c2c                __fp_mpack
+                0x0000000000006c30                __fp_mpack_finite
  .text.avr-libc.fplib
-                0x0000000000006bf8       0x28 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_powsodd.o)
-                0x0000000000006bf8                __fp_powsodd
+                0x0000000000006c48       0x28 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_powsodd.o)
+                0x0000000000006c48                __fp_powsodd
  .text.avr-libc.fplib
-                0x0000000000006c20       0x4e c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_powser.o)
-                0x0000000000006c20                __fp_powser
+                0x0000000000006c70       0x4e c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libm.a(fp_powser.o)
+                0x0000000000006c70                __fp_powser
  .text.avr-libc
-                0x0000000000006c6e       0x12 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memcpy.o)
-                0x0000000000006c6e                memcpy
+                0x0000000000006cbe       0x12 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memcpy.o)
+                0x0000000000006cbe                memcpy
  .text.avr-libc
-                0x0000000000006c80       0x24 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memmove.o)
-                0x0000000000006c80                memmove
+                0x0000000000006cd0       0x24 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memmove.o)
+                0x0000000000006cd0                memmove
  .text.avr-libc
-                0x0000000000006ca4        0xe c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memset.o)
-                0x0000000000006ca4                memset
-                0x0000000000006cb2                . = ALIGN (0x2)
+                0x0000000000006cf4        0xe c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memset.o)
+                0x0000000000006cf4                memset
+                0x0000000000006d02                . = ALIGN (0x2)
  *(.fini9)
- .fini9         0x0000000000006cb2        0x0 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_exit.o)
-                0x0000000000006cb2                _exit
-                0x0000000000006cb2                exit
+ .fini9         0x0000000000006d02        0x0 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_exit.o)
+                0x0000000000006d02                _exit
+                0x0000000000006d02                exit
  *(.fini9)
  *(.fini8)
  *(.fini8)
@@ -1160,11 +1163,11 @@ Address of section .text set to 0x4000
  *(.fini1)
  *(.fini1)
  *(.fini0)
- .fini0         0x0000000000006cb2        0x4 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_exit.o)
+ .fini0         0x0000000000006d02        0x4 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_exit.o)
  *(.fini0)
-                0x0000000000006cb6                _etext = .
+                0x0000000000006d06                _etext = .
 
-.data           0x0000000000806000       0x12 load address 0x0000000000006cb6
+.data           0x0000000000806000       0x12 load address 0x0000000000006d06
                 0x0000000000806000                PROVIDE (__data_start, .)
  *(.data)
  *(.data*)
@@ -1333,8 +1336,8 @@ Address of section .text set to 0x4000
                 0x0000000000806ee6                USART0_FramingErrorHandler
                 0x0000000000806ee8                USART0_ParityErrorHandler
                 0x0000000000806eea                PROVIDE (__bss_end, .)
-                0x0000000000006cb6                __data_load_start = LOADADDR (.data)
-                0x0000000000006cc8                __data_load_end = (__data_load_start + SIZEOF (.data))
+                0x0000000000006d06                __data_load_start = LOADADDR (.data)
+                0x0000000000006d18                __data_load_end = (__data_load_start + SIZEOF (.data))
 
 .noinit         0x0000000000806eea        0x0
                 [!provide]                        PROVIDE (__noinit_start, .)

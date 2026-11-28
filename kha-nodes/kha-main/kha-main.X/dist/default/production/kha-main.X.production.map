@@ -495,7 +495,7 @@ Address of section .text set to 0x4000
 .rela.plt
  *(.rela.plt)
 
-.text           0x0000000000004000     0x1cfe
+.text           0x0000000000004000     0x1d4e
  *(.vectors)
  .vectors       0x0000000000004000       0x90 C:/Program Files/Microchip/MPLABX/v6.20/packs/Microchip/AVR-Dx_DFP/2.4.286/gcc/dev/avr64dd32/avrxmega2/crtavr64dd32.o
                 0x0000000000004000                __vector_default
@@ -752,128 +752,131 @@ Address of section .text set to 0x4000
  .text.kha_stack_ui_cbr_change
                 0x0000000000004b12        0xa build/default/production/_ext/1798121363/kha-stack.o
                 0x0000000000004b12                kha_stack_ui_cbr_change
+ .text.kha_stack_stats_get
+                0x0000000000004b1c       0x5a build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004b1c                kha_stack_stats_get
  .text.kha_stack_crc8
-                0x0000000000004b1c       0x2e build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004b1c                kha_stack_crc8
+                0x0000000000004b76       0x2e build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004b76                kha_stack_crc8
  .text.kha_stack_eeprom_update
-                0x0000000000004b4a       0x32 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004b4a                kha_stack_eeprom_update
+                0x0000000000004ba4       0x32 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004ba4                kha_stack_eeprom_update
  .text.kha_stack_crc32
-                0x0000000000004b7c       0x4c build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004b7c                kha_stack_crc32
+                0x0000000000004bd6       0x4c build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004bd6                kha_stack_crc32
  .text.kha_stack_crc32_flash_and_store
-                0x0000000000004bc8       0xae build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004bc8                kha_stack_crc32_flash_and_store
+                0x0000000000004c22       0xae build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004c22                kha_stack_crc32_flash_and_store
  .text.kha_stack_msg_match
-                0x0000000000004c76       0x24 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004c76                kha_stack_msg_match
+                0x0000000000004cd0       0x24 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004cd0                kha_stack_msg_match
  .text.kha_stack_msg_addr_type
-                0x0000000000004c9a       0x30 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004c9a                kha_stack_msg_addr_type
+                0x0000000000004cf4       0x30 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004cf4                kha_stack_msg_addr_type
  .text.kha_stack_preset_cbr_change
-                0x0000000000004cca        0xa build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004cca                kha_stack_preset_cbr_change
+                0x0000000000004d24        0xa build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004d24                kha_stack_preset_cbr_change
  .text.kha_stack_preset
-                0x0000000000004cd4        0x6 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004cd4                kha_stack_preset
+                0x0000000000004d2e        0x6 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004d2e                kha_stack_preset
  .text.kha_stack_uart_read
-                0x0000000000004cda       0x2c build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004cda                kha_stack_uart_read
+                0x0000000000004d34       0x30 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004d34                kha_stack_uart_read
  .text.kha_stack_uart_init
-                0x0000000000004d06       0x3a build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004d06                kha_stack_uart_init
+                0x0000000000004d64       0x40 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004d64                kha_stack_uart_init
  .text.__vector_30
-                0x0000000000004d40       0x44 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004d40                __vector_30
+                0x0000000000004da4       0x44 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004da4                __vector_30
  .text.kha_stack_tx_slot_init
-                0x0000000000004d84       0x1c build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004d84                kha_stack_tx_slot_init
+                0x0000000000004de8       0x1c build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004de8                kha_stack_tx_slot_init
  .text.kha_stack_tx_create
-                0x0000000000004da0       0xbc build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004da0                kha_stack_tx_create
+                0x0000000000004e04       0xbc build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004e04                kha_stack_tx_create
  .text.kha_stack_log
-                0x0000000000004e5c       0x62 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004e5c                kha_stack_log
+                0x0000000000004ec0       0x62 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004ec0                kha_stack_log
  .text.kha_stack_stats_clear
-                0x0000000000004ebe       0x26 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004ebe                kha_stack_stats_clear
+                0x0000000000004f22       0x26 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004f22                kha_stack_stats_clear
  .text.kha_stack_register_get
-                0x0000000000004ee4       0x32 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004ee4                kha_stack_register_get
+                0x0000000000004f48       0x22 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004f48                kha_stack_register_get
  .text.kha_stack_register_set
-                0x0000000000004f16       0x82 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004f16                kha_stack_register_set
+                0x0000000000004f6a       0x82 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004f6a                kha_stack_register_set
  .text.kha_stack_register_wipe
-                0x0000000000004f98       0x2c build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004f98                kha_stack_register_wipe
+                0x0000000000004fec       0x2c build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000004fec                kha_stack_register_wipe
  .text.kha_stack_register_store
-                0x0000000000004fc4       0x3c build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000004fc4                kha_stack_register_store
+                0x0000000000005018       0x3c build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005018                kha_stack_register_store
  .text.kha_stack_register_load
-                0x0000000000005000       0x5e build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005000                kha_stack_register_load
+                0x0000000000005054       0x5e build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005054                kha_stack_register_load
  .text.kha_stack_tx_add
-                0x000000000000505e       0x60 build/default/production/_ext/1798121363/kha-stack.o
-                0x000000000000505e                kha_stack_tx_add
+                0x00000000000050b2       0x60 build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000050b2                kha_stack_tx_add
  .text.kha_stack_ui_enable
-                0x00000000000050be       0x30 build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000050be                kha_stack_ui_enable
+                0x0000000000005112       0x30 build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005112                kha_stack_ui_enable
  .text.kha_stack_preset_set
-                0x00000000000050ee       0x8e build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000050ee                kha_stack_preset_set
+                0x0000000000005142       0x8e build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005142                kha_stack_preset_set
  .text.kha_stack_send_ident_or_up
-                0x000000000000517c       0xf2 build/default/production/_ext/1798121363/kha-stack.o
-                0x000000000000517c                kha_stack_send_ident_or_up
+                0x00000000000051d0       0xf2 build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000051d0                kha_stack_send_ident_or_up
  .text.kha_stack_process_cmd
-                0x000000000000526e      0x472 build/default/production/_ext/1798121363/kha-stack.o
-                0x000000000000526e                kha_stack_process_cmd
+                0x00000000000052c2      0x438 build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000052c2                kha_stack_process_cmd
  .text.kha_process_rx
-                0x00000000000056e0       0x70 build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000056e0                kha_process_rx
+                0x00000000000056fa       0x70 build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000056fa                kha_process_rx
  .text.kha_stack_process_rx
-                0x0000000000005750      0x154 build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005750                kha_stack_process_rx
+                0x000000000000576a      0x18a build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000576a                kha_stack_process_rx
  .text.kha_stack_tx_slot_wait
-                0x00000000000058a4       0x3a build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000058a4                kha_stack_tx_slot_wait
+                0x00000000000058f4       0x3a build/default/production/_ext/1798121363/kha-stack.o
+                0x00000000000058f4                kha_stack_tx_slot_wait
  .text.kha_stack_tx_remove
-                0x00000000000058de       0x3c build/default/production/_ext/1798121363/kha-stack.o
-                0x00000000000058de                kha_stack_tx_remove
+                0x000000000000592e       0x3c build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000592e                kha_stack_tx_remove
  .text.kha_stack_process_tx
-                0x000000000000591a      0x104 build/default/production/_ext/1798121363/kha-stack.o
-                0x000000000000591a                kha_stack_process_tx
+                0x000000000000596a      0x104 build/default/production/_ext/1798121363/kha-stack.o
+                0x000000000000596a                kha_stack_process_tx
  .text.kha_stack_process_rx_tx
-                0x0000000000005a1e        0xe build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005a1e                kha_stack_process_rx_tx
+                0x0000000000005a6e        0xe build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005a6e                kha_stack_process_rx_tx
  .text.kha_stack_init_register
-                0x0000000000005a2c       0x5c build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005a2c                kha_stack_init_register
+                0x0000000000005a7c       0x5c build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005a7c                kha_stack_init_register
  .text.kha_stack_init_userrow
-                0x0000000000005a88       0xea build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005a88                kha_stack_init_userrow
+                0x0000000000005ad8       0xea build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005ad8                kha_stack_init_userrow
  .text.kha_stack_init_version_and_crc
-                0x0000000000005b72       0x8a build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005b72                kha_stack_init_version_and_crc
+                0x0000000000005bc2       0x8a build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005bc2                kha_stack_init_version_and_crc
  .text.kha_stack_manual_interaction_occured
-                0x0000000000005bfc       0x1c build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005bfc                kha_stack_manual_interaction_occured
+                0x0000000000005c4c       0x1c build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005c4c                kha_stack_manual_interaction_occured
  .text.kha_stack_init
-                0x0000000000005c18       0x9e build/default/production/_ext/1798121363/kha-stack.o
-                0x0000000000005c18                kha_stack_init
+                0x0000000000005c68       0x9e build/default/production/_ext/1798121363/kha-stack.o
+                0x0000000000005c68                kha_stack_init
  .text.avr-libc
-                0x0000000000005cb6       0x12 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memcpy.o)
-                0x0000000000005cb6                memcpy
+                0x0000000000005d06       0x12 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memcpy.o)
+                0x0000000000005d06                memcpy
  .text.avr-libc
-                0x0000000000005cc8       0x24 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memmove.o)
-                0x0000000000005cc8                memmove
+                0x0000000000005d18       0x24 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memmove.o)
+                0x0000000000005d18                memmove
  .text.avr-libc
-                0x0000000000005cec        0xe c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memset.o)
-                0x0000000000005cec                memset
-                0x0000000000005cfa                . = ALIGN (0x2)
+                0x0000000000005d3c        0xe c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avrxmega2\libc.a(memset.o)
+                0x0000000000005d3c                memset
+                0x0000000000005d4a                . = ALIGN (0x2)
  *(.fini9)
- .fini9         0x0000000000005cfa        0x0 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_exit.o)
-                0x0000000000005cfa                _exit
-                0x0000000000005cfa                exit
+ .fini9         0x0000000000005d4a        0x0 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_exit.o)
+                0x0000000000005d4a                _exit
+                0x0000000000005d4a                exit
  *(.fini9)
  *(.fini8)
  *(.fini8)
@@ -892,11 +895,11 @@ Address of section .text set to 0x4000
  *(.fini1)
  *(.fini1)
  *(.fini0)
- .fini0         0x0000000000005cfa        0x4 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_exit.o)
+ .fini0         0x0000000000005d4a        0x4 c:/users/kiu/documents/projects/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avrxmega2\libgcc.a(_exit.o)
  *(.fini0)
-                0x0000000000005cfe                _etext = .
+                0x0000000000005d4e                _etext = .
 
-.data           0x0000000000806000        0xc load address 0x0000000000005cfe
+.data           0x0000000000806000        0xc load address 0x0000000000005d4e
                 0x0000000000806000                PROVIDE (__data_start, .)
  *(.data)
  *(.data*)
@@ -1046,8 +1049,8 @@ Address of section .text set to 0x4000
                 0x0000000000806b15                USART0_FramingErrorHandler
                 0x0000000000806b17                USART0_ParityErrorHandler
                 0x0000000000806b19                PROVIDE (__bss_end, .)
-                0x0000000000005cfe                __data_load_start = LOADADDR (.data)
-                0x0000000000005d0a                __data_load_end = (__data_load_start + SIZEOF (.data))
+                0x0000000000005d4e                __data_load_start = LOADADDR (.data)
+                0x0000000000005d5a                __data_load_end = (__data_load_start + SIZEOF (.data))
 
 .noinit         0x0000000000806b19        0x0
                 [!provide]                        PROVIDE (__noinit_start, .)
