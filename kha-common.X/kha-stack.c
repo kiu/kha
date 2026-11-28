@@ -350,9 +350,8 @@ uint8_t kha_stack_register_get(uint8_t addr) {
         kha_stack_log(KHA_STACK_LOG_REGISTER_ADDR_ERROR, addr, kha_stack_register_len, 0x00);
         return 0x00;
     }
-    uint8_t val = kha_stack_register_buf[addr];
-    kha_stack_log(KHA_STACK_LOG_REGISTER_READ_SINGLE, addr, val, 0x00);
-    return val;
+    return kha_stack_register_buf[addr]; // no log: apps read their registers for every register frame they see
+                                         // (power: per register byte and button), with debug on that flooded the bus
 }
 
 bool kha_stack_register_set(uint8_t addr, uint8_t val, bool force_callback) {
@@ -849,9 +848,9 @@ void kha_stack_uart_rx_complete() { // interrupt, after every received byte, sto
 }
 
 uint8_t kha_stack_uart_read() {
-    uint8_t in = USART0_Read();
     uint8_t sreg = SREG;
-    cli();
+    cli(); // USART0_Read turns the RX interrupt off for a few instructions, other interrupts must not stretch that
+    uint8_t in = USART0_Read();
     if (kha_stack_uart_rx_fill > 0) {
         kha_stack_uart_rx_fill--;
     }
@@ -869,6 +868,9 @@ void kha_stack_uart_init() {
     USART0_FramingErrorCallbackRegister(kha_stack_uart_framing_error);
     USART0_OverrunErrorCallbackRegister(kha_stack_uart_overrun_error);
     USART0_RxCompleteCallbackRegister(kha_stack_uart_rx_complete);
+    // The RX interrupt may interrupt the others: with many falling edges per byte kha_stack_rx_detect's interrupt
+    // (same level, lower vector, so served first) takes most of the time and bytes got lost.
+    CPUINT.LVL1VEC = USART0_RXC_vect_num;
     SREG = sreg;
 }
 
@@ -892,6 +894,14 @@ void kha_stack_process_rx() {
             kha_stack_rx_buf_escape_detected = false;
             // Confirmed that message start was meant
             if (in == KHA_MSG_START_CONFIRM) {
+                if (kha_stack_rx_buf_state != KHA_STATE_MSG_DECODE_IDLE) { // the frame before was cut short
+                    bool len_known = kha_stack_rx_buf_state == KHA_STATE_MSG_DECODE_LENGTH;
+                    kha_stack_log(KHA_STACK_LOG_RX_DECODE_CUT_ERROR, len_known ? kha_stack_rx_buf_idx : 0x00,
+                            len_known ? kha_stack_rx_buf[0] : 0x00, 0x00);
+                    if (kha_stack_stats.rx_error_len != 0xFF) {
+                        kha_stack_stats.rx_error_len++;
+                    }
+                }
                 kha_stack_rx_buf_state = KHA_STATE_MSG_DECODE_START;
                 continue;
             }

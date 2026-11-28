@@ -82,6 +82,7 @@ extern "C" {
 #define KHA_STACK_LOG_RX_DECODE_START_MISSING_ERROR 0x42
 #define KHA_STACK_LOG_RX_DECODE_LEN_ERROR 0x43
 #define KHA_STACK_LOG_RX_DECODE_CRC_ERROR 0x44
+#define KHA_STACK_LOG_RX_DECODE_CUT_ERROR 0x47 // a new start cut the frame short: bytes so far, its len (counts as len error)
 
 #define KHA_STACK_LOG_TX 0x50
 #define KHA_STACK_LOG_TX_BUFFER_FULL_ERROR 0x51
